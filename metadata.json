@@ -1,0 +1,8 @@
+{
+  "name": "VGT ANALYTICS PRO",
+  "description": "Advanced Diesel Engine Performance & Statistical Analysis System for Variable Geometry Turbocharger (VGT) position and Intake Manifold Pressure (MAP) datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
